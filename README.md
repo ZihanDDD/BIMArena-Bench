@@ -251,6 +251,6 @@ re-grades saved results without an agent run.
 ## License
 
 The code is released under the [MIT License](LICENSE). Third-party content keeps its own
-terms (see [`LICENSE`](LICENSE)): the bundled Tapir add-on is MIT-licensed; the reasoning-track
+terms (see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)): the bundled Tapir add-on is MIT-licensed; the reasoning-track
 drawings adapted from CubiCasa5K are CC BY-NC 4.0, and the other adapted floor plans are
 included for non-commercial research use only. Revit and Archicad require their own licences.
