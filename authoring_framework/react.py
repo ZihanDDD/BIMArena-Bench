@@ -230,7 +230,7 @@ def _result_text(rec, cap=RESULT_CHARS):
 def _retrieved_docs(res):
     """The document names a LOOKUP result carries — console log only, so a log reader sees
     WHICH file/page a retrieval served without scrolling the payload. Skill bundles name
-    their files in '# SKILL:' headers; help/api-doc results carry page
+    their files in '# SKILL:' headers; documentation results carry page
     titles (the corpora's page identity — what a re-query takes verbatim)."""
     texts, names = [], []
     if isinstance(res, dict):

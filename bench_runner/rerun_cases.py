@@ -1180,7 +1180,7 @@ def main(argv=None):
                    help="file with one case id per line (# comments allowed)")
     p.add_argument("--note", default="", help="source.txt provenance line for these runs")
     p.add_argument("--timeout", type=float, default=None,
-                   help="agent timeout per case (s); default per phase (api 1800, gui 3600)")
+                   help="agent timeout per case (s); default 3600, the paper's 60-minute limit")
     p.add_argument("--save-wait", type=float, default=8.0)
     p.add_argument("--dialog-delay", type=float, default=1.5)
     p.add_argument("--focus-countdown", type=float, default=5.0)
