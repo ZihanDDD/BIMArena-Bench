@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation7",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Wall (×12); Inspect Project (×1)",
   "instruction": "The room boundaries have already been created in the project. Based on the room boundaries shown in the project, create the exterior and interior walls so that the room layout is properly enclosed and connected. Use only the existing exterior wall composite '100 Block Insulated Cavity' and only the existing interior wall composite 'Brick Double Plastered'. Do not create or modify wall composites; ensure exterior walls form the building envelope — each with its exterior face pointing outward and ALIGNED ON the room boundary shown (do not offset the envelope outward by the wall thickness) — and interior walls centred on their boundary lines, correctly separating the rooms.",

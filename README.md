@@ -76,7 +76,8 @@ the model for grading). The agent never uses them — it only sees the screen.
 
 **Archicad 29** (simplest — nothing to compile): install Archicad (its installer includes the
 library the cases use), then Options → Add-On Manager → Add →
-`bench_runner\backend\archicad\tapir_addon\TapirAddOn_AC29_Win.apx` → tick it → restart
+`bench_runner\backend\archicad\tapir_addon\TapirAddOn_AC29_Win.apx` (Tapir 1.5.3, the version used
+in the paper) → tick it → restart
 Archicad. Set the Toolbox to show text labels beside the icons (right-click the Toolbox).
 
 **Revit 2027**: install Revit, then install the **content library** — the cases' door,

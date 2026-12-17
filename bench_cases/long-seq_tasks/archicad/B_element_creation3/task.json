@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation3",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Wall Type (×1); Create Wall (×10); Inspect Project (×1); Query Materials (×1)",
   "instruction": "Two steps. (1) Create a new exterior wall composite with four layers, outside to inside: 10 mm plaster render, 120 mm insulation, a 150 mm concrete core, 10 mm plaster. Create no other composites. (2) Draw all exterior walls with this new composite as one continuous closed loop through these vertices (the coordinates are the OUTSIDE face of the walls; draw the loop so every wall's exterior finish faces outward): (2225, 7825) → (11100, 7825) → (11100, 2200) → (9850, 2200) → (9850, 0) → (2225, 0) → (2225, 425) → (0, 425) → (0, 4375) → (2225, 4375) → (2225, 7825). Create no other walls.",

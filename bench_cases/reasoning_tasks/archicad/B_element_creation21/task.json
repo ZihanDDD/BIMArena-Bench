@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation21",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Switch Active Story (×1); Create Wall (×16); Inspect Project (×1)",
   "instruction": "The project is empty. Create ONLY the exterior walls of a two-storey building; use the wall type 'Generic Wall/Shell' for every wall. Ground-floor outline, one closed loop (mm): (3500, 10200) → (3500, 8300) → (0, 8300) → (0, 800) → (3500, 800) → (3500, 0) → (10700, 0) → (10700, 8300) → (8000, 8300) → (8000, 10200) → back to (3500, 10200). The SECOND floor reuses the same outline minus the northern projection: everything north of y = 8300 is single-storey, so the upper outline closes straight along y = 8300. The outline coordinates are the OUTSIDE face of the walls; orient every wall so its exterior face points outward. Create nothing else.",

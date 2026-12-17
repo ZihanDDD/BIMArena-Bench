@@ -1155,7 +1155,7 @@ def main(argv=None):
     p.add_argument("--phase", choices=list(PHASES), required=True,
                    help="REQUIRED — which arm to run/grade: gui-raw (no retrieval tool — w/o support), "
                         "gui-docs (+ official documentation) or gui-support (+ documentation "
-                        "and the hand-written operational skills). It "
+                        "and the expert-curated operational skills). It "
                         "is passed straight to the agent's --tools and names the per-case "
                         "files (result_<phase>.* / score_<phase>.json)")
     p.add_argument("--bench-root", type=Path, default=None, metavar="DIR",

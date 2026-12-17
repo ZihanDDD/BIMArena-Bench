@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation1",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Wall Type (×1); Create Wall (×1); Inspect Project (×1); Query Materials (×1)",
   "instruction": "Based on the build-up drawing, create the matching wall type. Create a 6 m long, 2.7 m high external cavity wall using it.",

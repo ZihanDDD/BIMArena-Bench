@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation6",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Wall (×12); Inspect Project (×1)",
   "instruction": "The project is empty. Create exactly the following twelve walls, all 200 mm wide, using the wall type 'Generic - structural' (create no composites):\n- W1: (0, 9150) → (10200, 9150)\n- W2: (10200, 9150) → (10200, 4750)\n- W3: (9500, 4750) → (9500, 0)\n- W4: (9500, 0) → (0, 0)\n- W5: (0, 0) → (0, 9150)\n- W6: (8450, 9150) → (8450, 4750)\n- W7: (3279, 4750) → (10200, 4750)\n- W8: (0, 4750) → (2379, 4750)\n- W9: (2150, 4750) → (2150, 1700)\n- W10: (2150, 1700) → (0, 1700)\n- W11: (3300, 2100) → (3300, 0)\n- W12: (3750, 9150) → (3750, 4750)\nThe gap between W7 and W8 along y = 4750 is an open passage — leave it exactly as specified. Place no doors and no windows anywhere.",

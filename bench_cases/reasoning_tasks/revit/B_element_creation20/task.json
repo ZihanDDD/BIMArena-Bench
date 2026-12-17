@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation20",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Switch Active Story (×1); Create Window (×6); Inspect Project (×1)",
   "instruction": "The two-storey building's walls are already created, but there are no windows yet. Read the provided drawing and create the windows on BOTH floors, each an 'M_Window-Double-Hung' type at 1500 x 1500 mm, matching the host walls, positions, and sill heights shown. Do not create or modify any walls, and place no extra windows.",

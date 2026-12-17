@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation4",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Wall (×6); Inspect Project (×1)",
   "instruction": "The exterior walls of the building already exist as a closed loop; do not create, move, or modify them. Based on the provided floor plan, create the six interior partition walls using only the existing interior wall type 'Interior - 135mm Partition (2-hr)' with clean connections to the adjoining walls:\n- IntWall_1: (4225, 6175) → (0, 6175)\n- IntWall_2: (4225, 10700) → (4225, 3075)\n- IntWall_3: (0, 3825) → (4225, 3825)\n- IntWall_4: (2825, 6175) → (2825, 3825)\n- IntWall_5: (9725, 10700) → (9725, 5450)\n- IntWall_6: (4225, 0) → (4225, 1400)\nDo not create any other walls and do not create wall types.",

@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation17",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Room/Zone (×3); Inspect Project (×1)",
   "instruction": "The walls are already built. Create one named zone for each room the floorplan drawing shows, placing each zone inside the matching enclosed area with the name shown in the drawing. The living room is open to the entrance hall through a wall-less gap: stop the Living Room zone on the line between the two wall ends and give the hall no zone. Do not move or create any walls; only place the zones.",

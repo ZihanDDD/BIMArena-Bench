@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation12",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Load Library Element Type (×2); Create Window (×4); Replace Element Type (×4); Inspect Project (×1)",
   "instruction": "The model contains one rectangular room enclosed by four exterior walls. On the active storey, place exactly four windows; do not create or modify any walls. All distances are measured along the host wall, with corner distances taken from the outer face of the adjoining wall. Use a Triple Window type for two windows, both 1500 x 1500 mm with a 1000 mm sill height: one on the bottom (south) wall with its right edge 1500 mm from that wall's right corner, and one on the top (north) wall with its left edge 2000 mm from that wall's left corner. Use a Double-Hung Window type for the other two, both 1500 mm high: on the right (east) wall, 900 mm wide with a 1000 mm sill, its top edge 1200 mm below the top-right corner; on the left (west) wall, 100 mm wider than the east one with its sill 100 mm higher, its bottom edge 2100 mm above the bottom-left corner.",

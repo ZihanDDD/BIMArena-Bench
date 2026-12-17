@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation6",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Wall (×11); Inspect Project (×1)",
   "instruction": "The project is empty. Create exactly the following twelve walls, all 200 mm wide, using the project's generic 200 mm basic wall type, height 3000 mm (create no types):\n- north exterior: (-8552, 5167) → (1448, 5167)\n- west exterior: (-8552, -3783) → (-8552, 5167)\n- middle horizontal, west of the open passage: (-8552, 767) → (-6273, 767)\n- middle horizontal, east of the open passage: (-5373, 767) → (1448, 767)\n- east exterior, upper band: (1448, 767) → (1448, 5167)\n- kitchen/bedroom partition: (-5002, 767) → (-5002, 5167)\n- bedroom/balcony partition: (-302, 767) → (-302, 5167)\n- south exterior: (-8552, -3783) → (748, -3783)\n- east exterior, lower band: (748, -3783) → (748, 767)\n- entry/living partition: (-5452, -3783) → (-5452, -2183)\n- WC south wall: (-8552, -2083) → (-6602, -2083)\n- WC east wall: (-6602, -2083) → (-6602, 767)\nThe gap between the two 'middle horizontal' walls is an open passage — leave it exactly as specified. Place no doors and no windows anywhere.",

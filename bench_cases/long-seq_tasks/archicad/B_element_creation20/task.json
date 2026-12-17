@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation20",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Switch Active Story (×1); Create Window (×6); Inspect Project (×1)",
   "instruction": "The two-storey building's walls are already created, but there are no windows yet. Place six windows in total, all 1500 × 1500 mm, on the east vertical exterior wall: on EACH of the two storeys, three windows centred at y = 1800, y = 4200 and y = 6600 mm. Ground-storey windows get a 900 mm sill height; upper-storey windows get a 1000 mm sill height. Do not create or modify any walls, and place no extra windows.",

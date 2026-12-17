@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation17",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Room/Zone (×3); Inspect Project (×1)",
   "instruction": "The walls are already built; do not move or create any walls. Create exactly three named zones, one in each enclosed room, so that each zone fills its room:\n- 'Living Room' in the room containing point (8231, 9866); the living room is open to the entrance hall at its south-east corner through a wall-less gap — stop the zone on the line between the two wall ends there, and give the hall no zone\n- 'Bedroom' in the enclosed area containing point (13881, 9916)\n- 'Kitchen' in the enclosed area containing point (5681, 5866)",

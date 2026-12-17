@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation5",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Wall (×2); Inspect Project (×1)",
   "instruction": "The rectangular exterior-wall loop (wall loop 8000 x 6000 mm) is already built. Create two interior walls forming a cross: one connecting the midpoints of the south and north walls, one connecting the midpoints of the west and east walls. Use only the existing interior wall type 'Interior - 79mm Partition (1-hr)'. Do not modify the exterior walls or create anything else.",

@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation8",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Wall (×7); Inspect Project (×1)",
   "instruction": "Based on the floorplan drawing, draw the walls only. Read the outline and every wall length from the drawing's dimension lines. All exterior walls use the same existing wall type 'Exterior - Brick on Mtl. Stud'; do not create a new one. All interior walls use the existing wall type 'Interior - 79mm Partition (1-hr)'. Wall height is connected to the level 2 storey. Author every exterior wall with its exterior finish facing outward.",

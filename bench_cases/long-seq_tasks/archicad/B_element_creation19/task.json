@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation19",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Room/Zone (×5); Inspect Project (×1)",
   "instruction": "Five rooms exist on the active storey; four are fully enclosed, and the Living Room (top-left) and the Hallway (center) open into each other through a wall-less passage — split them on the line of the short wall stub at x = 5927. Create one zone in each enclosed area, named by its position:\n- Top-left = Living Room\n- Bottom-left = Bedroom 1 \n- Bottom-right = Kitchen\n- Top-right = Bedroom 2\n- Center = Hallway\nPlace each zone's placement point inside the matching enclosed area so the zone fills that room; do not move or create any walls.",

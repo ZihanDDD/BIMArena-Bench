@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation12",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Load Library Element Type (×2); Create Window (×4); Replace Element Type (×4); Inspect Project (×1)",
   "instruction": "The model contains one rectangular room enclosed by four exterior walls. On the active storey, place exactly four windows; do not create or modify any walls. All distances are measured along the host wall, with corner distances taken from the inner (room-side) face of the adjoining wall. Use an 'M_Window-Double-Hung-Double' type for two windows, both 1900 x 1550 mm with a 1000 mm sill height: one on the bottom (south) wall with its right edge 1500 mm from that wall's right corner, and one on the top (north) wall with its left edge 2000 mm from that wall's left corner. Use an 'M_Window-Sliding-Four' type, 1650 mm wide, for the other two: on the left (west) wall 600 mm tall, its top edge 1200 mm below the top-left corner; on the right (east) wall 300 mm taller than the west one, its bottom edge 2100 mm above the bottom-right corner.",

@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation11",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Window (×3); Replace Element Type (×3); Inspect Project (×1)",
   "instruction": "The model contains one rectangular room enclosed by four exterior walls; do not create, move, or modify any walls. Place exactly three windows from the same existing window family, all with a 915 mm sill height: one 915 mm wide roughly centred on the left (west) wall and one 406 mm wide roughly centred on the right (east) wall, both 610 mm high; on the top (north) wall, roughly centred, one as wide as those two are high and twice as tall as it is wide. Place no additional windows.",

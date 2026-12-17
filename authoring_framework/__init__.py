@@ -8,5 +8,5 @@ role and ONE loop (`react.py`):
 
 The action space is the TOOL LAYER (`authoring_framework/tools/`): the GUI operations plus
 the retrieval lookups. `--tools gui-raw | gui-docs | gui-support` is the support axis — official
-documentation only, or that plus the hand-written operational skills.
+documentation only, or that plus the expert-curated operational skills.
 """

@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation14",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Slab (×2); Create Slab Opening (×1); Inspect Project (×1)",
   "instruction": "The walls and rooms of both the first and the second floor are already created, but there are no slabs yet. Create the floor slab for BOTH floors, each following its storey's exterior-wall footprint, with the slab boundary flush with the exterior walls' OUTER face. In the SECOND floor's slab, cut a stairwell opening the size of the Stairwell room; the first floor's slab gets no opening. Do not modify any walls or rooms.",

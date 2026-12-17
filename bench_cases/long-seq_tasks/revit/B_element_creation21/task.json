@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation21",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Switch Active Story (×1); Create Wall (×16); Inspect Project (×1)",
   "instruction": "The project is empty. Create ONLY the exterior walls of a two-storey building; all walls must be 200 mm wide - use the project's generic 200 mm basic wall type. Ground-floor outline as one closed loop (mm): (3500, 10200) → (3500, 8300) → (0, 8300) → (0, 800) → (3500, 800) → (3500, 0) → (10700, 0) → (10700, 8300) → (8000, 8300) → (8000, 10200) → back to (3500, 10200). Second-floor outline as one closed loop: (0, 8300) → (0, 800) → (3500, 800) → (3500, 0) → (10700, 0) → (10700, 8300) → back to (0, 8300). The outline coordinates are the OUTSIDE face of the walls. Create nothing else.",

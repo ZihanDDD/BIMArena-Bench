@@ -11,9 +11,9 @@ in the specs. What the agent may LOOK UP is the run's `--tools` MODE (`env["gui_
            Revit 2027, indexed together; the other application's pages are misses). This is
            what a human operator would read.
   "skills" (gui-support)  the documentation PLUS `operational_skill_retrieval` — the
-           hand-written per-capability procedures under `software_skills/` (the authors'
-           operational support). A procedure walks through exactly the operations the
-           benchmark tests, which is why it exists only in gui-support.
+           expert-curated per-capability procedures under `software_skills/` (the authors'
+           operational support): one procedure per fundamental capability and application,
+           written independently of the benchmark tasks; served only in gui-support.
 
 The docs on each tool ARE its spec: `ToolRegistry.tool_specs()` turns them into the function
 declarations the model is given.
@@ -251,9 +251,9 @@ def _documentation_retrieval(ctx, query, max_pages=3):
 
 
 def _skill_tool(env):
-    """The hand-written gesture recipes — the *-skills modes' learning channel. Pre-packaged
-    knowledge (a recipe walks through exactly the operations the benchmark tests), which is
-    why the raw modes serve the official help instead and never this."""
+    """The expert-curated gesture recipes — the gui-support mode's operational skills: one
+    recipe per fundamental capability and application, written independently of the benchmark
+    tasks. Served only in gui-support; gui-raw has no lookup and gui-docs the official help."""
     return Tool(
         name="operational_skill_retrieval", family=FAMILY, group="External Support", writes=False,
         summary="LOOK IT UP FIRST: read this application's written recipe for an operation "

@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation3",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Wall Type (×1); Create Wall (×10); Inspect Project (×1); Query Materials (×1)",
   "instruction": "Based on the drawing, first create the required exterior wall type: match the layers, materials, thicknesses, and layer order shown. Then draw all exterior walls with this wall type as one continuous closed loop through these vertices, returning to the start (the coordinates are the OUTSIDE face of the walls; draw the loop so every wall's exterior finish faces outward): (2225, 7825) → (11100, 7825) → (11100, 2200) → (9850, 2200) → (9850, 0) → (2225, 0) → (2225, 425) → (0, 425) → (0, 4375) → (2225, 4375) → (2225, 7825)",

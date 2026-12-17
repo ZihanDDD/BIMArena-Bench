@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation2",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Wall (×6); Inspect Project (×1)",
   "instruction": "Create the exterior walls as one continuous closed loop using only the existing exterior wall type 'Exterior - Brick on Mtl. Stud'; do not create or modify a wall type. Draw the exterior boundary through these vertices: (0, 0) -> (5800, 0) -> (5800, 5450) -> (11150, 5450) -> (11150, 10700) -> (0, 10700) -> (0, 0), with the wall height connected to the level 2 storey. Orient every wall so its exterior face points outward. All corners must close cleanly with no duplicate segments. Create no other walls.",

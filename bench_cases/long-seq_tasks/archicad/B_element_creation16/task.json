@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation16",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Stair (×1); Inspect Project (×1)",
   "instruction": "The walls are already built. Create exactly one straight stair inside the wall-enclosed room in the bottom-left corner, ascending to the right (walking line in +x). Size and position it to fit entirely inside that room, clashing with nothing. Do not create or modify walls, rooms, or slabs; only place the one stair.",

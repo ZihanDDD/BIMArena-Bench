@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation9",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Door (×4); Replace Element Type (×4); Inspect Project (×1)",
   "instruction": "The room is a simple rectangle with four exterior walls already built; do not create, move, or modify them. Place four doors, one roughly centred on each wall: single-leaf 900 x 2100 mm on the top and bottom walls, double-leaf 1500 x 2100 mm on the left and right walls. The two double doors are escape doors; by code an escape door swings in the escape direction, and every other door swings into the room it serves. Place no additional doors.",

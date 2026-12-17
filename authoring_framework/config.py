@@ -138,7 +138,7 @@ LLM_CACHE = (os.getenv("LLM_CACHE", "1").strip().lower() not in ("0", "false", "
 #   gui-raw      w/o support    no retrieval tool at all;
 #   gui-docs     w/ doc         `documentation_retrieval` (the vendors' official help);
 #   gui-support  w/ doc+skill   the documentation PLUS `operational_skill_retrieval` (the
-#                               benchmark authors' hand-written per-capability procedures).
+#                               benchmark authors' expert-curated per-capability procedures).
 _TOOL_MODES = {
     "gui-raw":     {"families": ("gui",), "gui_learning": None},
     "gui-docs":    {"families": ("gui",), "gui_learning": "help"},

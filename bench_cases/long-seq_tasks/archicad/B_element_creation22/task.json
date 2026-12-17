@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation22",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Wall (×6); Inspect Project (×1); Query Types (×1)",
   "instruction": "Create ONLY the exterior walls of the ground floor (walls only — no doors, windows, stairs, or furniture). Do NOT create any new wall composite — use these EXISTING composites: the front facade wall uses '100 Block Insulated Cavity'; every other exterior wall uses 'Double 50 Block Cavity'. Author every wall with its exterior face pointing outward. Walls:\n- front facade: (0, 0) → (6143, 0)\n- east wall: (6143, 0) → (6143, 9060)\n- rear wall (east part): (6143, 9060) → (4143, 9060)\n- rear jog wall: (4143, 9060) → (4143, 10838)\n- rear wall (west part): (4143, 10838) → (0, 10838)\n- west wall: (0, 10838) → (0, 0)\nCreate nothing else.",

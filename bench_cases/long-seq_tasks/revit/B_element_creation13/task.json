@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation13",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Slab (×1); Inspect Project (×1)",
   "instruction": "Create one floor slab on the active storey covering the entire footprint of the existing exterior walls. The slab boundary must be flush with the walls' outer surface (including any finish layer), not on the wall centreline. Reuse the existing floor type '160mm Concrete With 50mm Metal Deck'; do not create a new one. Do not create or modify walls; only create the one slab.",

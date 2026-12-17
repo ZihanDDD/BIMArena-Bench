@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation8",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Wall (×8); Inspect Project (×1)",
   "instruction": "Draw the walls only; the project is empty. All exterior walls use the same existing composite '100 Block Insulated Cavity'; the one interior wall uses the existing composite 'Brick Double Plastered'. Do not create composites. Every exterior wall's exterior face points outward. Exterior walls:\n- (0, 8610) → (8663, 8610)\n- (8663, 8610) → (12775, 8610)\n- (12775, 8610) → (12775, 5600)\n- (12775, 5600) → (8386, 5600)\n- (8663, 0) → (0, 0)\n- (0, 0) → (0, 8610)\n- (8663, 0) → (8663, 5600)\nInterior wall:\n- (8663, 5874) → (8663, 8610)\nCreate no other walls.",

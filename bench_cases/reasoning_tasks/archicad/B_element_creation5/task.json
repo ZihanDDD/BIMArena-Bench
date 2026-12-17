@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation5",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Wall (×2); Inspect Project (×1)",
   "instruction": "The rectangular exterior-wall loop is already built. Create the interior walls shown in the drawing, matching the wall thickness dimensioned on it; any wall type or composite of that thickness is fine. Walls only - do not place any zones. Do not modify the exterior walls or create anything else.",

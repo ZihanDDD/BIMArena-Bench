@@ -2,7 +2,7 @@
 
     tools/gui/   the ACTION SPACE: the computer-use route — screen, mouse, keyboard — plus its
                  two retrieval lookups: `documentation_retrieval` (the vendors' official help,
-                 both modes) and `operational_skill_retrieval` (the hand-written per-capability
+                 both modes) and `operational_skill_retrieval` (the expert-curated per-capability
                  procedures, gui-support only).
 
 The applications' programming interfaces are NOT here: the harness-side backends the bench

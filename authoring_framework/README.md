@@ -62,7 +62,7 @@ documentation → the benchmark authors' OPERATIONAL SUPPORT on top):
 |---|---|
 | `gui-raw` | mouse/keyboard ops only; the screen is captured and shown every turn (no tool) |
 | `gui-docs` | gui-raw + `documentation_retrieval` (the official application help) |
-| `gui-support` (default) | gui-docs + `operational_skill_retrieval` (the hand-written per-capability procedures) |
+| `gui-support` (default) | gui-docs + `operational_skill_retrieval` (the expert-curated per-capability procedures) |
 
 The GUI tools are application-agnostic, and nothing tells the agent which application it is
 in: it reads the screen. `--target` only narrows which application's operational skills the

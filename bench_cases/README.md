@@ -17,28 +17,28 @@
 | [A_setup_types7](#a_setup_types7) | Project Initialization (1) | `drawing.png` | ArchiCAD+Revit, sourced figure |
 | [A_setup_types8](#a_setup_types8) | Project Initialization (1) | `drawing.png` | ArchiCAD+Revit |
 | [A_setup_types9](#a_setup_types9) | Project Initialization (1) | `drawing.png` | ArchiCAD+Revit |
-| [B_element_creation1](#b_element_creation1) | Model Authoring (2) | `drawing.png` | ArchiCAD+Revit |
-| [B_element_creation2](#b_element_creation2) | Model Authoring (2) | `text-only` | ArchiCAD+Revit |
-| [B_element_creation3](#b_element_creation3) | Model Authoring (2) | `drawing.png` | ArchiCAD+Revit, sourced figure |
-| [B_element_creation4](#b_element_creation4) | Model Authoring (2) | `drawing.png` | ArchiCAD+Revit |
-| [B_element_creation5](#b_element_creation5) | Model Authoring (2) | `drawing.png` | ArchiCAD+Revit |
-| [B_element_creation6](#b_element_creation6) | Model Authoring (2) | `drawing.png` | ArchiCAD+Revit |
-| [B_element_creation7](#b_element_creation7) | Model Authoring (2) | `text-only` | ArchiCAD+Revit |
-| [B_element_creation8](#b_element_creation8) | Model Authoring (2) | `drawing.png` | ArchiCAD+Revit |
-| [B_element_creation9](#b_element_creation9) | Model Authoring (2) | `text-only` | ArchiCAD+Revit |
-| [B_element_creation10](#b_element_creation10) | Model Authoring (2) | `text-only` | ArchiCAD+Revit |
-| [B_element_creation11](#b_element_creation11) | Model Authoring (2) | `text-only` | ArchiCAD+Revit |
-| [B_element_creation12](#b_element_creation12) | Model Authoring (2) | `text-only` | ArchiCAD+Revit |
-| [B_element_creation13](#b_element_creation13) | Model Authoring (2) | `text-only` | ArchiCAD+Revit |
-| [B_element_creation14](#b_element_creation14) | Model Authoring (2) | `text-only` | ArchiCAD+Revit |
-| [B_element_creation15](#b_element_creation15) | Model Authoring (2) | `drawing.png` | ArchiCAD+Revit |
-| [B_element_creation16](#b_element_creation16) | Model Authoring (2) | `text-only` | ArchiCAD+Revit |
-| [B_element_creation17](#b_element_creation17) | Model Authoring (2) | `drawing.png` | ArchiCAD+Revit |
-| [B_element_creation18](#b_element_creation18) | Model Authoring (2) | `drawing.png` | ArchiCAD+Revit |
-| [B_element_creation19](#b_element_creation19) | Model Authoring (2) | `text-only` | ArchiCAD+Revit |
-| [B_element_creation20](#b_element_creation20) | Model Authoring (2) | `drawing.png` | ArchiCAD+Revit |
-| [B_element_creation21](#b_element_creation21) | Model Authoring (2) | `text-only` | ArchiCAD+Revit |
-| [B_element_creation22](#b_element_creation22) | Model Authoring (2) | `drawing1.png, drawing2.png` | ArchiCAD+Revit |
+| [B_element_creation1](#b_element_creation1) | Element Authoring (2) | `drawing.png` | ArchiCAD+Revit |
+| [B_element_creation2](#b_element_creation2) | Element Authoring (2) | `text-only` | ArchiCAD+Revit |
+| [B_element_creation3](#b_element_creation3) | Element Authoring (2) | `drawing.png` | ArchiCAD+Revit, sourced figure |
+| [B_element_creation4](#b_element_creation4) | Element Authoring (2) | `drawing.png` | ArchiCAD+Revit |
+| [B_element_creation5](#b_element_creation5) | Element Authoring (2) | `drawing.png` | ArchiCAD+Revit |
+| [B_element_creation6](#b_element_creation6) | Element Authoring (2) | `drawing.png` | ArchiCAD+Revit |
+| [B_element_creation7](#b_element_creation7) | Element Authoring (2) | `text-only` | ArchiCAD+Revit |
+| [B_element_creation8](#b_element_creation8) | Element Authoring (2) | `drawing.png` | ArchiCAD+Revit |
+| [B_element_creation9](#b_element_creation9) | Element Authoring (2) | `text-only` | ArchiCAD+Revit |
+| [B_element_creation10](#b_element_creation10) | Element Authoring (2) | `text-only` | ArchiCAD+Revit |
+| [B_element_creation11](#b_element_creation11) | Element Authoring (2) | `text-only` | ArchiCAD+Revit |
+| [B_element_creation12](#b_element_creation12) | Element Authoring (2) | `text-only` | ArchiCAD+Revit |
+| [B_element_creation13](#b_element_creation13) | Element Authoring (2) | `text-only` | ArchiCAD+Revit |
+| [B_element_creation14](#b_element_creation14) | Element Authoring (2) | `text-only` | ArchiCAD+Revit |
+| [B_element_creation15](#b_element_creation15) | Element Authoring (2) | `drawing.png` | ArchiCAD+Revit |
+| [B_element_creation16](#b_element_creation16) | Element Authoring (2) | `text-only` | ArchiCAD+Revit |
+| [B_element_creation17](#b_element_creation17) | Element Authoring (2) | `drawing.png` | ArchiCAD+Revit |
+| [B_element_creation18](#b_element_creation18) | Element Authoring (2) | `drawing.png` | ArchiCAD+Revit |
+| [B_element_creation19](#b_element_creation19) | Element Authoring (2) | `text-only` | ArchiCAD+Revit |
+| [B_element_creation20](#b_element_creation20) | Element Authoring (2) | `drawing.png` | ArchiCAD+Revit |
+| [B_element_creation21](#b_element_creation21) | Element Authoring (2) | `text-only` | ArchiCAD+Revit |
+| [B_element_creation22](#b_element_creation22) | Element Authoring (2) | `drawing1.png, drawing2.png` | ArchiCAD+Revit |
 | [C_model_editing1](#c_model_editing1) | Model Revision (3) | `text-only` | ArchiCAD+Revit |
 | [C_model_editing2](#c_model_editing2) | Model Revision (3) | `text-only` | ArchiCAD+Revit |
 | [C_model_editing3](#c_model_editing3) | Model Revision (3) | `text-only` | ArchiCAD+Revit |
@@ -208,7 +208,7 @@
 
 > Based on the provided section view, set up the corresponding storeys in the project, including the correct number of levels, elevations, and storey heights. When done, make the fourth floor the active storey and leave its floor plan open.
 
-## Model Authoring (2)
+## Element Authoring (2)
 
 ### B_element_creation1
 

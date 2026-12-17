@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation18",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Room/Zone (×14); Inspect Project (×1)",
   "instruction": "The walls are already built; do not move or create any walls. Create exactly eleven named rooms, one per enclosed area, each placed inside the matching area so it fills that room:\n- 'Bedroom 1' at (1467, 6235)\n- 'Bedroom 2' at (1822, 3621)\n- 'Living Room' at (5940, 5985)\n- 'Kitchen' at (9568, 5577)\n- 'Bathroom' at (11060, 3163)\n- 'Sauna' at (11340, 1193)\n- 'Entry' at (8855, 1400)\n- 'Hall' at (7236, 3373)\n- 'Utility' at (3881, 1828)\n- 'Walk-in Closet' at (5554, 1828)\n- 'WC' at (7250, 1828)\nWhere areas are not fully separated by walls (Living Room / Kitchen / Hall), add room separation lines as needed so the three rooms tile the open area without overlapping.",

@@ -114,7 +114,7 @@ def main():
     out.write(f"\n## GUI tools (computer-use) ({total})\n\n")
     out.write("Every mode gets the mouse / keyboard operations. `documentation_retrieval` "
               "(the official help corpus) is served in `gui-docs` and `gui-support`; "
-              "`operational_skill_retrieval` (the hand-written `software_skills/` "
+              "`operational_skill_retrieval` (the expert-curated `software_skills/` "
               "procedures) only in `gui-support`.\n\n")
     _grouped(out, gui_tools, "###")
     import pathlib

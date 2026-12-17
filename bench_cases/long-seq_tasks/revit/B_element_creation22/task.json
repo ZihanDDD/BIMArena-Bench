@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation22",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Wall (×6); Inspect Project (×1); Query Types (×1)",
   "instruction": "Create ONLY the exterior walls of the ground floor (walls only - no doors, windows, stairs, or furniture). Do NOT create any new wall type - use these EXISTING types: the front facade wall uses the brick type 'Exterior - Brick on Mtl. Stud'; every other exterior wall uses the block type 'Exterior - Block on Mtl. Stud'. Author every wall with its exterior face pointing outward. Draw each wall exactly on the line given (corner offsets already included):\n- front facade (brick): (230, 0) → (5913, 0)\n- right side wall: (6143, 175) → (6143, 8830)\n- porch recess horizontal: (5913, 9060) → (3912, 9060)\n- porch recess vertical: (4142, 8830) → (4142, 10608)\n- rear facade: (3912, 10838) → (230, 10838)\n- left side wall: (0, 10608) → (0, 175)\nCreate nothing else.",

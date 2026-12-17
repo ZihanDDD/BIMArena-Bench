@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation18",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Room/Zone (×14); Inspect Project (×1)",
   "instruction": "The walls are already built. Create one named room for each room the floorplan drawing shows, placing each room inside the matching enclosed area with the name shown in the drawing. Do not move or create any walls; only place the rooms.",

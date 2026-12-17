@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation17",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Room/Zone (×3); Inspect Project (×1)",
   "instruction": "The walls are already built; do not move or create any walls. Create exactly three named rooms, one in each enclosed area, so that each room fills its area:\n- 'Kitchen' in the enclosed area containing point (5475, 4072)\n- 'Bedroom' in the enclosed area containing point (13464, 9120)\n- 'Living Room' in the enclosed area containing point (8362, 7847)",

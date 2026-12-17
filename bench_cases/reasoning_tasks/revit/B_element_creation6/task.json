@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation6",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Wall (×11); Inspect Project (×1)",
   "instruction": "Based on the provided floorplan drawing, create the corresponding BIM model. Reproduce the walls shown in the drawing. The following room dimensions are clear internal dimensions between finished wall faces:\n- Kitchen: 3350 × 4200 mm\n- Bedroom: 4500 × 4200 mm\n- Balcony: 1550 × 4200 mm\n- Living room: 6000 × 4350 mm\n- Entry area including WC: 2900 × 4350 mm\n- WC: 1750 × 2650 mm\nAll exterior and interior walls must be 200 mm wide - use the project's generic 200 mm basic wall type and with the height 3000mm. Read the wall openings from the drawing and treat the two kinds differently. Where a DOOR or a WINDOW symbol sits in a wall, that wall runs through behind it: build it as one continuous wall and leave no gap there. Where a wall simply STOPS and starts again with no door or window symbol — an open passage between two rooms — leave that gap exactly as drawn. Place no doors and no windows anywhere in the model. Every wall must otherwise be properly connected to its neighbours.",

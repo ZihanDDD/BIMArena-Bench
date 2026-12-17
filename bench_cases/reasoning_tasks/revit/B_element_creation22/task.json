@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation22",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Wall (×6); Inspect Project (×1); Query Types (×1)",
   "instruction": "drawing1 is the ground-floor plan; drawing2 shows the front and rear elevations. Create ONLY the exterior walls from the floor plan, reading the outline and lengths from its dimension lines (walls only - ignore all doors, windows, stairs, and furniture). Choose the wall types from the elevations: the front facade uses the finish shown in the FRONT elevation, and every other exterior wall uses the finish shown in the REAR elevation. Judge which side is the front from the drawings. Do NOT create any new wall type - pick suitable EXISTING wall types from the project. Author every wall with its exterior face pointing outward. Create nothing else.",

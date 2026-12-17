@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation8",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Wall (×7); Inspect Project (×1)",
   "instruction": "Draw the walls only; the project is empty. All exterior walls use the existing wall type 'Exterior - Brick on Mtl. Stud' with the exterior finish facing outward; the interior wall uses the existing wall type 'Interior - 79mm Partition (1-hr)'. Set every wall's top constraint to Level 2. Do not create wall types. Draw each wall exactly on the line given (corner offsets already included).\nExterior walls:\n- north: (-10437, 5608) → (1995, 5608)\n- east (upper): (2170, 5433) → (2170, 2772)\n- notch horizontal: (1995, 2597) → (-2117, 2597)\n- east (lower): (-1942, 2772) → (-1942, -2806)\n- south: (-2117, -2981) → (-10437, -2981)\n- west: (-10612, -2806) → (-10612, 5433)\nInterior wall:\n- (-1938, 2772) → (-1938, 5433)\nCreate no other walls.",

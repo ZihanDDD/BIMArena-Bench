@@ -29,7 +29,7 @@ retrieval tool); `gui-docs` = plus `documentation_retrieval` (the vendors' offic
 
 ## GUI tools (computer-use) (17)
 
-Every mode gets the mouse / keyboard operations. `documentation_retrieval` (the official help corpus) is served in `gui-docs` and `gui-support`; `operational_skill_retrieval` (the hand-written `software_skills/` procedures) only in `gui-support`.
+Every mode gets the mouse / keyboard operations. `documentation_retrieval` (the official help corpus) is served in `gui-docs` and `gui-support`; `operational_skill_retrieval` (the expert-curated `software_skills/` procedures) only in `gui-support`.
 
 ### Mouse Interaction
 

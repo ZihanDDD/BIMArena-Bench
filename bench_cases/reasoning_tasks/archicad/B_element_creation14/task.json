@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation14",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Slab (×2); Create Slab Opening (×1); Inspect Project (×1)",
   "instruction": "The walls and rooms of both floors are already created, but there are no slabs yet. Create the floor slab for BOTH floors, each following its storey's exterior-wall footprint, with the boundary flush with the exterior walls' OUTER face. Use existing slab composites — create none. Do not modify any walls or rooms.",

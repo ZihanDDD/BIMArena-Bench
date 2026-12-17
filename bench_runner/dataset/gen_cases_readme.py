@@ -26,7 +26,7 @@ TREE = CASES / "reasoning_tasks"             # the main-bench subset the documen
 # The paper's SIX BIM-authoring categories of the Long-Sequence and Reasoning tracks.
 CATEGORIES = {
     "A_setup_types": ("A", "Project Initialization (1)"),
-    "B_element_creation": ("B", "Model Authoring (2)"),
+    "B_element_creation": ("B", "Element Authoring (2)"),
     "C_model_editing": ("C", "Model Revision (3)"),
     "D_model_completion": ("D", "Model Completion (4)"),
     "E_model_checking": ("E", "Model Checking (5)"),

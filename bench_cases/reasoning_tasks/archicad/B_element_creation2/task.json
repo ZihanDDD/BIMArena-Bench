@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation2",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Wall (×6); Inspect Project (×1)",
   "instruction": "The building's footprint is the union of two rectangular volumes: the WEST wing spans 5800 mm in x and 10700 mm in y, with its south-west corner at (0, 0); the EAST wing spans 5350 mm in x and 5250 mm in y, attached to the east side of the west wing and flush with its north edge. All wing dimensions and the (0, 0) corner are measured on the OUTSIDE face of the walls. Derive the outline of the combined footprint and create its perimeter as exterior walls, one continuous closed loop, using only the existing exterior wall composite '100 Block Insulated Cavity' with every wall's exterior face pointing outward; do not create or modify a composite. Wall ONLY the perimeter of the union. All corners must close cleanly with no duplicate segments. Create no other walls.",

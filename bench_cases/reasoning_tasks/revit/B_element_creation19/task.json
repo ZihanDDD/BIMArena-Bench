@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation19",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Room/Zone (×5); Inspect Project (×1)",
   "instruction": "Five areas are already enclosed by existing walls; do not move or create any walls. Create one named room filling each enclosed area, working out which is which: the central space is the Hallway; the largest of the four outer rooms is Bedroom 1 and the smallest is the Kitchen; of the remaining two, the western is the Living Room and the eastern is Bedroom 2.",

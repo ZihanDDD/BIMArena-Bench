@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation1",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "Revit",
   "required_capabilities": "Create Wall Type (×1); Create Wall (×1); Inspect Project (×1); Query Materials (×1)",
   "instruction": "Create a 6 m long, 2.7 m high external cavity wall. The wall consists of five layers, outside to inside: 115 mm outer brick facing leaf, 50 mm ventilated cavity, 50 mm mineral wool insulation, 175 mm structural masonry inner leaf, and 15 mm internal plaster.",

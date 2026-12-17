@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation9",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Door (×4); Replace Element Type (×4); Inspect Project (×1)",
   "instruction": "The room is a simple rectangle with four exterior walls already built. Do not create, move, or modify any walls. Place exactly four doors, each roughly centred on its host wall: one single-leaf 900 × 2100 mm door on the top wall and one on the bottom wall, both opening inward into the room; one double-leaf 1500 × 2100 mm door on the left wall and one on the right wall, both opening outward. Do not place any additional doors.",

@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation1",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Wall Type (×1); Create Wall (×1); Inspect Project (×1); Query Materials (×1)",
   "instruction": "Create two external cavity walls using the same composite: one 6 m long and 3 m high, and one 5 m long and 2.7 m high. The walls consist of five layers, outside to inside: 115 mm outer brick facing leaf, 50 mm ventilated cavity, 50 mm mineral wool insulation, 175 mm structural masonry inner leaf, and 15 mm internal plaster. Create no other walls.",

@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation15",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Slab Type (×1); Create Slab (×1); Inspect Project (×1); Query Materials (×1)",
   "instruction": "Two steps: (1) create a new slab composite with a timber parquet finish based on the provided section view; (2) create one floor slab on the active storey using this slab composite, covering the entire footprint of the existing exterior walls, flush with the walls' outer surface, tracing the outline from the live model. Set the slab's reference plane to Core Top, positioned at the storey level. Do not create or modify any walls; only create the new slab composite and the one slab on the active storey.",

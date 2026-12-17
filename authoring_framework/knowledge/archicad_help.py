@@ -13,7 +13,7 @@ the page's screenshots (PNG bytes) for the vision model — most of the value is
 screenshots.
 
 It is reached through the GUI family's `documentation_retrieval` TOOL (`tools/gui/`): with the
-hand-written software-skill recipes banned from the pool, this corpus is the GUI route's ONE
+expert-curated software-skill recipes banned from the pool, this corpus is the GUI route's ONE
 learning channel, so retrieval quality matters. What the scorer does and why:
 
   - WHOLE-TOKEN matching over a light STEM (plural/-ing/-ed folded, trailing e dropped, y->i),

@@ -1,6 +1,6 @@
 {
   "id": "B_element_creation8",
-  "category": "Model Authoring",
+  "category": "Element Authoring",
   "authoring_tool": "ArchiCAD",
   "required_capabilities": "Create Wall (×8); Inspect Project (×1)",
   "instruction": "Based on the floorplan drawing, draw the walls only. Read the outline and every wall length from the drawing's dimension lines. All exterior walls use the same existing composite '100 Block Insulated Cavity'; do not create a new one. All interior walls use the existing composite 'Brick Double Plastered'. Author every exterior wall with its exterior finish facing outward.",
