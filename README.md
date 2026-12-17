@@ -1,5 +1,9 @@
 # BIMArena — BIM authoring by computer use
 
+Code and data for **BIMArena: Benchmarking Domain-Specialized Computer-Use in Professional
+Building Modeling** (ICLR 2027) — Zihan Deng, Changyu Du, Stefan Fuchs, André Borrmann,
+Technical University of Munich.
+
 An LLM agent operates **Autodesk Revit 2027** or **Graphisoft Archicad 29** through the
 graphical user interface — screenshots in, mouse and keyboard out — and must bring the model
 to the state a task requires (a text specification and/or 2D architectural drawings). The
@@ -232,3 +236,21 @@ re-grades saved results without an agent run.
   `expected_result` schema.
 - [`bench_runner/backend/revit/addon/README.md`](bench_runner/backend/revit/addon/README.md) — the
   Revit add-in.
+
+## Citation
+
+```bibtex
+@inproceedings{deng2027bimarena,
+  title     = {{BIMArena}: Benchmarking Domain-Specialized Computer-Use in Professional Building Modeling},
+  author    = {Deng, Zihan and Du, Changyu and Fuchs, Stefan and Borrmann, Andr{\'e}},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
+}
+```
+
+## License
+
+The code is released under the [MIT License](LICENSE). Third-party content keeps its own
+terms (see [`LICENSE`](LICENSE)): the bundled Tapir add-on is MIT-licensed; the reasoning-track
+drawings adapted from CubiCasa5K are CC BY-NC 4.0, and the other adapted floor plans are
+included for non-commercial research use only. Revit and Archicad require their own licences.
