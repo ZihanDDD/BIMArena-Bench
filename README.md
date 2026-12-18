@@ -1,7 +1,7 @@
 # BIMArena — BIM authoring by computer use
 
 Code and data for **BIMArena: Benchmarking Domain-Specialized Computer-Use in Professional
-Building Modeling** (ICLR 2027) — Zihan Deng, Changyu Du, Stefan Fuchs, André Borrmann,
+Building Modeling** (ICLR 2027) — Zihan Deng, Stefan Fuchs, Changyu Du, André Borrmann,
 Technical University of Munich.
 
 An LLM agent operates **Autodesk Revit 2027** or **Graphisoft Archicad 29** through the
@@ -242,7 +242,7 @@ re-grades saved results without an agent run.
 ```bibtex
 @inproceedings{deng2027bimarena,
   title     = {{BIMArena}: Benchmarking Domain-Specialized Computer-Use in Professional Building Modeling},
-  author    = {Deng, Zihan and Du, Changyu and Fuchs, Stefan and Borrmann, Andr{\'e}},
+  author    = {Deng, Zihan and Fuchs, Stefan and Du, Changyu and Borrmann, Andr{\'e}},
   booktitle = {International Conference on Learning Representations (ICLR)},
   year      = {2027}
 }
